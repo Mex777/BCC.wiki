@@ -3,7 +3,6 @@
 In our game development project, we use [JIRA backlog](https://team-di4ibsyxzflo.atlassian.net/jira/software/projects/BCC/list) to create user stories. We use user stories to capture the essence of our features and requirements. User stories provide a non-technical description of how players will interact with different elements of the game. They focus on the player's experience, emotions, and the story conveyed through these interactions.
 
 ## Categories
-# 
 We organize our tasks into two main categories:
 
 1. **Creative Tasks**:
@@ -39,3 +38,6 @@ We assign priorities to our tasks to ensure efficient development:
     - These tasks can be deferred if necessary.
 
 By organizing our work using user stories and priorities, we aim to create an engaging and polished game experience for our players.
+
+## Example
+![Backlog picture](https://github.com/Mex777/BCC/blob/BCC-20-Documentation/Resources/JiraBacklog.png)

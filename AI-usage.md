@@ -11,7 +11,7 @@ In our game development process, we harnessed the power of various AI tools to e
 - **Artificial Creativity**: Adobe Firefly, an AI-powered tool, inspired our game's visual aesthetics. By generating concept art, character designs, and environment sketches, Firefly sparked our creativity and influenced our artistic direction.
 - **Iterative Design**: We iterated on Firefly-generated images, refining them to fit our game's narrative and style. The tool's ability to produce diverse and imaginative visuals accelerated our design process.
 
-## 3. **Sound Generation AI for Game Audio**
+## 3. **Suno AI for Game Audio**
 - **Custom Soundtracks**: Leveraging AI-driven sound generation tools, we composed custom soundtracks for our game. For instance:
   - *"A calm, heroic, medieval song signaling the start of an amazing journey"*: We used AI to create uplifting, adventure-themed music that set the tone for exploration.
   - *"Somber, medieval, dark song about the death of the heroine"*: AI-generated melancholic melodies enhanced emotional moments in our narrative.
